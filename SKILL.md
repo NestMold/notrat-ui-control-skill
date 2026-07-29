@@ -1,7 +1,17 @@
 ---
-
-## name: notrat-ui-control  
+name: notrat-ui-control
+slug: notrat-ui-control
+version: 1.0.0
+displayName: Notrat UI Control
 description: 通过 MCP 工具操控 Notrat 应用 UI 外观（主题色彩、字体、侧边栏、编辑器样式等）。当用户要求修改 Notrat 界面样式、改字体颜色、改背景色、调整侧边栏、自定义 UI 组件时使用此技能。不需要 Notrat 源代码，纯靠 MCP slot_set_style / config_set 等工具完成。
+homepage: https://github.com/NestMold/notrat-ui-control-skill
+license: MIT
+tags:
+  - ui
+  - notrat
+  - theme
+  - css
+---
 
 # Notrat UI Control（无源码操控指南）
 
